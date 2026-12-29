@@ -17,8 +17,7 @@
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://codolio.com/profile/SWAPNIL0608">
     <img src="https://www.google.com/s2/favicons?domain=codolio.com&sz=64" width="24" align="center"/> Codolio</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-
+  
 
 ---
 
