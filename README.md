@@ -53,8 +53,8 @@ I'm also exploring intelligent applications using LangChain, large language mode
 
 ![Spring Security](https://img.shields.io/badge/Spring_Security-161B22?style=for-the-badge&logo=springsecurity&logoColor=6DB33F)
 ![JWT](https://img.shields.io/badge/JWT-161B22?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-161B22?style=for-the-badge&logo=postman&logoColor=FF6C37)
-![Microservices](https://img.shields.io/badge/Microservices-161B22?style=for-the-badge)
+![REST API]
+![Microservices]
 
 ### Databases & Messaging
 
